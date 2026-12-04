@@ -418,6 +418,7 @@ export default {
             margin: 10px 0;
             display: flex;
             align-items: center;
+            cursor: pointer;
 
             img {
               width: 50px;
